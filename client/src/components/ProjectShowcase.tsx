@@ -127,7 +127,7 @@ export default function ProjectShowcase() {
   };
 
   return (
-    <section id="projects" className="py-24 sm:py-32 md:py-40 bg-[#181719] relative border-t border-white/10 overflow-hidden">
+    <section id="projects" className="pt-10 sm:pt-14 md:pt-16 pb-24 sm:pb-32 md:pb-40 bg-[#181719] relative overflow-hidden">
       {/* Subtle Architectural Grid Texture */}
       <div className="absolute inset-0 architectural-grid opacity-20 pointer-events-none" />
 
